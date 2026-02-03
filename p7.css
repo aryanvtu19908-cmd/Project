@@ -1,0 +1,73 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background: linear-gradient(135deg,#4a90e2,#5bc0eb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+     
+    height: 90vh;
+    margin: 250px;
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.card{
+    background: #2c3e66;
+    width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px 10px;
+}
+.card h1{
+    text-align: center;
+    /* font-size: 30px; */
+    margin-bottom: 20px;
+
+}
+.container astroForm{
+    margin-top: 30px;
+     text-align: center;
+    
+}
+ input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+div{
+    text-align: center;
+    font-size: 20px;
+    padding: 2px;
+     color: chocolate;
+}
+
+.result{
+    margin-top: 15px;
+    height: 40px;
+    border-radius: 6px;
+    background: rgba(141, 11, 11, 0);
+}
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #5bc0eb;
+    color: #000;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
